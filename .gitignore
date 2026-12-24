@@ -1,0 +1,28 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+
+# Keep verified release hex
+!releases/*.hex
+
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.exe
+
+# IDE / OS
+.settings/
+.metadata/
+.DS_Store
+Thumbs.db
